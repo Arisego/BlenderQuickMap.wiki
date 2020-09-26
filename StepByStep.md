@@ -61,7 +61,7 @@ Once a *Source Bone* is selected, select *Target Bone* to follow with. After the
 
 ## Save load
 
-This will save all the link configure you specified in this panel.
+*Save* button will save all the link configure you specified in this panel.
 
 You can save configure out before bake as something may break blender down. You can also load configure back if you want do re-target between the same armatures next time.
 
