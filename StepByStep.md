@@ -18,7 +18,7 @@ If "QuickMap" tab is missing, check your plugin installation and make sure its e
 
 ## Generate Control
 
-Select *Source Armature*, and the *Generate Control* Button will appear.
+Select the armature you want to copy animation to, and the *Generate Control* Button will appear.
 
 Re-target only works in object mode, but sometimes mode will automatically be changed to *Edit Mode* while you click on armature. *Generate Control* button will disappear while mode or object type miss-match.
 
@@ -48,18 +48,22 @@ After the *Target Armature* is selected, you will then have the choice to build 
 
 Select the bone you want to follow in the *Source Bone List* above. 
 
-Once a *Source Bone* is selected you can now configure how it is linked to *Target Armature*.
+Once a *Source Bone* is selected, select *Target Bone* to follow with. After the *Source Bone* and *Target Bone* is selected, you can now configure how it is linked to *Target Armature*.
 
 - *Location* toggles whether *Source Bone* will follow *Follower A* with location copied
 - *Rotation* toggles whether *Source Bone* will follow *Follower A* with rotation copied.
 - *Relative Rotation* controls the relative rotation between *Follower A* and *Follower B*.
 - *Relative Location* controls the relative location between *Follower A* and *Follower B*.
 
+> Note: Location follow will not success if your bone is attached to parent bone.
+>
+> This always happen while you want to just test this plugin, if you press E to extrude bone, they are attached and linked by default.
+
 ## Save load
 
 This will save all the link configure you specified in this panel.
 
-You can save configure out before bake as something may break blender done. You can also load configure back if you want do re-target between the same armatures.
+You can save configure out before bake as something may break blender down. You can also load configure back if you want do re-target between the same armatures next time.
 
 ## Bake and refresh
 
